@@ -6,13 +6,23 @@
   </picture>
 </p>
 
+<p align="center"><strong>Your music, from your own server.</strong></p>
+
 <p align="center">
   <a href="https://sonor.fi"><img alt="Sonor on the desktop: the home page, with the now-playing panel open" src="assets/sonor-desktop.webp" width="800"></a>
 </p>
 
-Sonor is a music player for the music server you already run: Navidrome and other Subsonic or
-OpenSubsonic servers, Jellyfin, Emby and Plex. It runs on macOS, Windows, Linux, iPhone (with
-CarPlay), iPad and Android (with Android Auto). More at **[sonor.fi](https://sonor.fi)**.
+Sonor is a music player for Navidrome and other Subsonic or OpenSubsonic servers, Jellyfin, Emby
+and Plex. It runs on macOS, Windows, Linux, Android (with Android Auto), iPhone (with CarPlay) and
+iPad. More at **[sonor.fi](https://sonor.fi)**.
+
+It has offline downloads, playback on your other devices, casting to speakers and TVs, synced
+lyrics, likes and ratings, gapless playback, CarPlay and Android Auto, Siri, scrobbling with a
+switch, playlists and a queue, and radio from any song. With Plex there are no likes, no radio from
+a song and no playing on your other devices.
+
+With a discovery provider on your server (Octo, octo-fiesta or Aurral), Sonor also finds music you
+don't have yet. [How music discovery works](https://sonor.fi/discover).
 
 ## Try the public beta
 
