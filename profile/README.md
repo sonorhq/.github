@@ -1,4 +1,14 @@
-# Sonor
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/sonor-logo-on-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/sonor-logo-on-light.svg">
+    <img alt="Sonor" src="assets/sonor-logo-on-light.svg" width="280">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://sonor.fi"><img alt="Sonor on the desktop: the home page, with the now-playing panel open" src="assets/sonor-desktop.webp" width="800"></a>
+</p>
 
 Sonor is a music player for the music server you already run: Navidrome and other Subsonic or
 OpenSubsonic servers, Jellyfin, Emby and Plex. It runs on macOS, Windows, Linux, iPhone (with
